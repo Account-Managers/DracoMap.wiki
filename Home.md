@@ -1,3 +1,3 @@
 Welcome to the DracoMap wiki!
-![](https://webpokemon.net/logo/logo.png)
+![DracoMap](https://webpokemon.net/logo/logo.png)
 
